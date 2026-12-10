@@ -241,3 +241,17 @@ footer {
         padding: 45px 15px;
     }
 }
+
+/* Keyboard Accessibility */
+a:focus-visible {
+    outline: 3px solid white;
+    outline-offset: 4px;
+    border-radius: 5px;
+}
+
+/* Better text selection */
+::selection {
+    background: #a78bfa;
+    color: white;
+}
+
